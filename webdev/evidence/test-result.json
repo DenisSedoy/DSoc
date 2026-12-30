@@ -1,0 +1,30 @@
+{
+  "login_get": 200,
+  "anonymous_blocked": true,
+  "wrong_password_rejected": true,
+  "authenticated_chat": 200,
+  "history_http": 200,
+  "history_records": 9,
+  "sent_as_Вася": [
+    [
+      20,
+      "Вася",
+      "Проверка связи.",
+      "2026-12-30 10:48:49"
+    ],
+    [
+      19,
+      "Вася",
+      "Чат работает!",
+      "2026-12-30 10:48:49"
+    ],
+    [
+      18,
+      "Вася",
+      "Привет всем!",
+      "2026-12-30 10:48:49"
+    ]
+  ],
+  "database_persistence": true,
+  "result": "PASS"
+}

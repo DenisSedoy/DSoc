@@ -1,0 +1,10 @@
+127.0.0.1 - - [30/Dec/2026 10:48:49] "GET /login.php HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 10:48:49] "GET /chat.php HTTP/1.1" 401 -
+127.0.0.1 - - [30/Dec/2026 10:48:49] "GET /api/addMessage.php?msg=test HTTP/1.1" 401 -
+127.0.0.1 - - [30/Dec/2026 10:48:49] "POST /login.php HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 10:48:49] "POST /login.php HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 10:48:49] "GET /chat.php HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 10:48:49] "GET /api/addMessage.php?msg=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82+%D0%B2%D1%81%D0%B5%D0%BC%21 HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 10:48:49] "GET /api/addMessage.php?msg=%D0%A7%D0%B0%D1%82+%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82%21 HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 10:48:49] "GET /api/addMessage.php?msg=%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0+%D1%81%D0%B2%D1%8F%D0%B7%D0%B8. HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 10:48:49] "GET /api/history.php HTTP/1.1" 200 -

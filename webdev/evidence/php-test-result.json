@@ -1,0 +1,31 @@
+{
+  "url": "http://127.0.0.1:8080/login.php",
+  "server": "Apache/2.4.72 (Debian)",
+  "php_header": "PHP/8.3.38",
+  "login": 200,
+  "authenticated_chat": true,
+  "history_http": 200,
+  "new_messages": [
+    [
+      "21",
+      "Вася",
+      "Проверка связи.",
+      "2026-12-30 10:21:31"
+    ],
+    [
+      "20",
+      "Вася",
+      "Чат работает!",
+      "2026-12-30 10:21:31"
+    ],
+    [
+      "19",
+      "Вася",
+      "Привет всем!",
+      "2026-12-30 10:21:30"
+    ]
+  ],
+  "reload": true,
+  "javascript_errors": [],
+  "result": "PASS"
+}

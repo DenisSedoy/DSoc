@@ -1,0 +1,31 @@
+services:
+  db:
+    image: mariadb:11.4
+    environment:
+      MARIADB_DATABASE: chat
+      MARIADB_USER: chat_app
+      MARIADB_PASSWORD: chat_local_demo
+      MARIADB_ROOT_PASSWORD: root_local_demo
+    volumes:
+      - chat_db:/var/lib/mysql
+      - ./chat.sql:/docker-entrypoint-initdb.d/01-chat.sql:ro
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  web:
+    build: .
+    ports:
+      - "127.0.0.1:8080:80"
+    environment:
+      DB_HOST: db
+      DB_PORT: "3306"
+      DB_NAME: chat
+      DB_USER: chat_app
+      DB_PASSWORD: chat_local_demo
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  chat_db:
